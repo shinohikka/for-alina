@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для самой милой!</title>
+    <style>
+        body {
+            background-color: #ffeef8; /* Нежно-розовый фон */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #d63384;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 400px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #854d6e;
+        }
+
+        .cat-img {
+            width: 100%;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .hearts {
+            font-size: 2rem;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Ты — милашка!</h1>
+        <p>Просто хотел напомнить, что ты солнышко, целую и не скучай, а блины я тебе потом и сам сделаю, как приедешь.</p>
+        
+        <!-- Ссылка на милого котика -->
+        <img src="https://preview.redd.it/cat-couple-cuddling-not-mine-v0-lmx79n1jq1f61.jpg?width=640&crop=smart&auto=webp&s=54a55a73b6aecd6b2d15dd9f53c9f1d24340b744" alt="Милый котик" class="cat-img">
+
+        <div class="hearts">💗</div>
+    </div>
+
+</body>
+</html>
